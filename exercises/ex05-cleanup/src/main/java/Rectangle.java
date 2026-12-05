@@ -6,7 +6,7 @@ public class Rectangle {
   private double height;
 
   /**
-   * Constructor
+   * Constructor.
    *
    * @param w width
    * @param h height
@@ -17,7 +17,7 @@ public class Rectangle {
   }
 
   /**
-   * Area
+   * Area.
    *
    * @return the area
    */
@@ -26,7 +26,7 @@ public class Rectangle {
   }
 
   /**
-   * scales the rectangle
+   * Scales the rectangle.
    *
    * @param factor the factor to scale by
    */
@@ -36,7 +36,7 @@ public class Rectangle {
   }
 
   /**
-   * Comparison
+   * Comparison.
    *
    * @param other another rectangle
    * @return whether this rectangle is larger than other
